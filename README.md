@@ -31,10 +31,7 @@ The photos used in the gallery are from Unsplash.
 
 Download the project and open `index.html` in your browser.
 
-## Live Website
+**Live Website:**
+https://ashu2sh-hub.github.io/Lumina-Image-gallery/
 
-The project is hosted using GitHub Pages.
 
-## Internship Task
-
-This project was created as part of my CodeAlpha Frontend Development Internship.
